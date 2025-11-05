@@ -1,0 +1,10 @@
+<resources>
+    <!-- 🎨 Palet Tema Hitam-Emas-Putih -->
+    <color name="colorPrimary">#FFD700</color>        <!-- Gold -->
+    <color name="colorOnPrimary">#000000</color>      <!-- Hitam -->
+    <color name="colorSecondary">#FFFFFF</color>      <!-- Putih -->
+    <color name="colorBackground">#121212</color>     <!-- Hitam pekat -->
+    <color name="colorSurface">#1E1E1E</color>        <!-- Abu kehitaman -->
+    <color name="colorOnBackground">#FFFFFF</color>   <!-- Putih teks -->
+    <color name="colorOnSurface">#E0E0E0</color>      <!-- Abu terang -->
+</resources>

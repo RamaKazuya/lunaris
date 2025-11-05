@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lunaris Notes</string>
+    <string name="note_title">Judul Catatan</string>
+    <string name="note_content">Isi Catatan</string>
+    <string name="save_note">Simpan Catatan</string>
+    <string name="view_saved_note">Lihat Catatan Tersimpan</string>
+    <string name="create_new_note">Buat Catatan Baru</string>
+</resources>
